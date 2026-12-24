@@ -1,0 +1,18 @@
+section,label_zh,label_en,value,unit,sample
+title_length,最短,Shortest,8,characters,149
+title_length,第25百分位,25th percentile,18,characters,149
+title_length,中位數,Median,22,characters,149
+title_length,第75百分位,75th percentile,26,characters,149
+title_length,最長,Longest,30,characters,149
+title_content,房型,Home type or room count,68,percent,149
+title_content,車位,Parking,48,percent,149
+title_content,表情符號或星號,Emoji or stars,47,percent,149
+title_content,樓層,Floor,23,percent,149
+title_content,捷運、高鐵、車站,MRT or HSR or train station,17,percent,149
+title_content,專任、獨家、承辦,Exclusive listing wording,16,percent,149
+title_content,裝潢、全新,Renovated or brand new,15,percent,149
+title_content,景觀、視野、棟距,View or open outlook,15,percent,149
+title_content,價格好談、便宜、超值,Price appeal wording,13,percent,149
+title_content,國小、國中、學區,School or school district,10,percent,149
+title_content,採光、通風,Daylight or ventilation,10,percent,149
+title_content,稀有、錯過、最後,Scarcity wording,7,percent,149
