@@ -14,6 +14,7 @@ Original counts on how Taiwan's property platforms work, collected by MaiHouses 
 | [591-sold-listing-views.csv](data/591-sold-listing-views.csv) | How many views does a listing get before it is marked sold? 591 物件成交前有多少人看過 | 149 for-sale listings | 2026-12-17 to 12-23 |
 | [591-sold-listing-titles.csv](data/591-sold-listing-titles.csv) | What do sold listings put in their titles? 成交物件的標題都寫什麼 | 149 titles | 2026-12-17 to 12-23 |
 | [ai-answer-citations-taiwan-real-estate.csv](data/ai-answer-citations-taiwan-real-estate.csv) | Which sites do ChatGPT, Gemini and Google AI cite on Taiwan housing? AI 回答台灣房地產問題引用哪些網站 | 46 prompts, 261 answers | 2026-11-25 to 12-23 |
+| [condo-court-judgments-taiwan.csv](data/condo-court-judgments-taiwan.csv) | How do Taiwan courts rule on condo disputes: leaks, noise, falling tiles, parking, community fines? 漏水、噪音、外牆磁磚、車位、社區罰款，法院怎麼判 | 26 public judgments with links | Checked 2026-12-24 |
 
 ## Key findings｜重點數字
 
@@ -28,6 +29,11 @@ Original counts on how Taiwan's property platforms work, collected by MaiHouses 
 - Excluding MaiHouses, the most cited site in 261 AI answers was Leju (**20 answers**), then Taiwan's official price registry and R.TUBE (16 each), 591 and Facebook (15 each).
   扣掉邁房子，261 則 AI 答案最常引用樂居，再來是內政部實價登錄和 R.TUBE。
 
+- **Upstairs noise**: 2 of 4 cases won. Both winners had neighbours or police records. One owner logged 673 over-limit readings in a year on his own meter and still lost.
+  樓上噪音 4 件中 2 件勝訴，都有鄰居或警察的紀錄；自己測到 673 次超標的那件敗訴。
+- **Upstairs leaks**: repair awards in 3 of 4 cases ran from about NT$132,000 to NT$398,000.
+  樓上漏水 4 件中 3 件有判賠，約 13 萬到 39 萬多元。
+
 ## Limits｜使用前先看
 
 1. **Community Q&A**: first 100 Taichung communities in 591's default order; 3 without the standard ten questions were left out. One city, one day.
@@ -37,12 +43,22 @@ Original counts on how Taiwan's property platforms work, collected by MaiHouses 
 3. **AI citations**: MaiHouses chose the prompts, and some were about our own services. Our own site was cited in 43 answers and is left out of the ranking. Do not read it as a platform ranking.
    題目由邁房子挑選，不能當成平台排名。
 
+4. **Court judgments**: hand-picked public cases, mostly first instance. They are not a random sample, so do not read them as win rates. Not legal advice.
+   判決是人工挑選的公開案例，多數為第一審，不能當成勝訴率，也不是法律意見。
+
 ## Full write-ups｜完整文章
 
 - [591 社區評價可信嗎？實測 100 個社區頁](https://maihouses.com/learn/591-community-page-resident-reviews-study) ([English](https://maihouses.com/learn/taiwan-apartment-community-reviews-english))
 - [591 瀏覽人數多少算正常？](https://maihouses.com/learn/591-listing-views-how-many-is-normal)
 - [591 標題要寫幾個字？](https://maihouses.com/learn/591-listing-title-length-examples)
 - [ChatGPT 推薦房仲和找房網站時引用誰？](https://maihouses.com/learn/chatgpt-citation-study-taiwan-real-estate-2026)
+
+- [樓上噪音怎麼蒐證才有用？](https://maihouses.com/learn/upstairs-noise-evidence-court-cases-taiwan)
+- [樓上漏水不處理怎麼辦？](https://maihouses.com/learn/upstairs-neighbor-leak-not-fixing-taiwan)
+- [外牆漏水、磁磚掉落誰負責？](https://maihouses.com/learn/exterior-wall-leak-falling-tiles-who-pays-taiwan)
+- [社區車位可以租給外面的人嗎？](https://maihouses.com/learn/community-parking-space-rent-to-outsiders-taiwan)
+- [管委會可以罰錢嗎？](https://maihouses.com/learn/condo-committee-fine-residents-legal-taiwan)
+- [公設點交流程怎麼走？](https://maihouses.com/learn/new-condo-common-facilities-handover-guide-taiwan)
 
 ## About MaiHouses｜關於邁房子
 
