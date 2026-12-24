@@ -14,7 +14,7 @@ Original counts on how Taiwan's property platforms work, collected by MaiHouses 
 | [591-sold-listing-views.csv](data/591-sold-listing-views.csv) | How many views does a listing get before it is marked sold? 591 物件成交前有多少人看過 | 149 for-sale listings | 2026-12-17 to 12-23 |
 | [591-sold-listing-titles.csv](data/591-sold-listing-titles.csv) | What do sold listings put in their titles? 成交物件的標題都寫什麼 | 149 titles | 2026-12-17 to 12-23 |
 | [ai-answer-citations-taiwan-real-estate.csv](data/ai-answer-citations-taiwan-real-estate.csv) | Which sites do ChatGPT, Gemini and Google AI cite on Taiwan housing? AI 回答台灣房地產問題引用哪些網站 | 46 prompts, 261 answers | 2026-11-25 to 12-23 |
-| [condo-court-judgments-taiwan.csv](data/condo-court-judgments-taiwan.csv) | How do Taiwan courts rule on condo disputes: leaks, noise, falling tiles, parking, community fines? 漏水、噪音、外牆磁磚、車位、社區罰款，法院怎麼判 | 26 public judgments with links | Checked 2026-12-24 |
+| [condo-court-judgments-taiwan.csv](data/condo-court-judgments-taiwan.csv) | How do Taiwan courts rule on condo disputes: leaks, noise, falling tiles, parking, community fines, management fees, new-home warranty, late presale handover and expired leases? 漏水、噪音、外牆磁磚、車位、社區罰款、管理費調漲、房屋保固、預售屋晚交屋、租約到期不搬，法院怎麼判 | 48 public judgments with links | Checked 2026-12-24 |
 
 ## Key findings｜重點數字
 
@@ -59,6 +59,13 @@ Original counts on how Taiwan's property platforms work, collected by MaiHouses 
 - [社區車位可以租給外面的人嗎？](https://maihouses.com/learn/community-parking-space-rent-to-outsiders-taiwan)
 - [管委會可以罰錢嗎？](https://maihouses.com/learn/condo-committee-fine-residents-legal-taiwan)
 - [公設點交流程怎麼走？](https://maihouses.com/learn/new-condo-common-facilities-handover-guide-taiwan)
+- [管理費可以調漲嗎？](https://maihouses.com/learn/condo-management-fee-increase-rules-taiwan)
+- [房屋保固幾年？](https://maihouses.com/learn/new-home-warranty-years-builder-refuse-repair-taiwan)
+- [預售屋交屋流程](https://maihouses.com/learn/presale-home-handover-process-checklist-taiwan)
+- [區分所有權人會議紀錄範本](https://maihouses.com/learn/condo-owners-meeting-minutes-template-delivery-taiwan)
+- [租約到期不續租怎麼通知？](https://maihouses.com/learn/lease-expired-not-renewing-notice-template-taiwan)
+- [防火巷可以停車、堆東西嗎？](https://maihouses.com/learn/fire-lane-private-land-parking-clutter-report-fine-taiwan)
+- [水電過戶要帶什麼？](https://maihouses.com/learn/utility-account-transfer-after-buying-home-taiwan-2026)
 
 ## About MaiHouses｜關於邁房子
 
