@@ -1,0 +1,17 @@
+section,label_zh,label_en,listings,share_pct,viewers_median,views_per_day_median,value
+summary,瀏覽人數最少,Minimum viewers,149,,,,17
+summary,瀏覽人數第25百分位,25th percentile viewers,149,,,,62
+summary,瀏覽人數中位數,Median viewers,149,,,,128
+summary,瀏覽人數第75百分位,75th percentile viewers,149,,,,256
+summary,瀏覽人數第90百分位,90th percentile viewers,149,,,,533
+summary,瀏覽人數最多,Maximum viewers,149,,,,4097
+summary,成交天數中位數,Median days to sold,149,,,,46
+viewers_band,不到50人,Under 50 viewers,24,16,,,
+viewers_band,50到99人,50 to 99 viewers,39,26,,,
+viewers_band,100到199人,100 to 199 viewers,41,28,,,
+viewers_band,200到499人,200 to 499 viewers,29,19,,,
+viewers_band,500人以上,500 or more viewers,16,11,,,
+days_listed,14天以內,Within 14 days,11,,43,5.4,
+days_listed,15到30天,15 to 30 days,21,,65,3.2,
+days_listed,31到60天,31 to 60 days,97,,134,2.8,
+days_listed,超過60天,Over 60 days,20,,196,2.3,
